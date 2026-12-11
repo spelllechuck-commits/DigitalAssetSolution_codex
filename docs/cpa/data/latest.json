@@ -2,19 +2,19 @@
   "version": "4.3-data-reliability",
   "collection_health": {
     "calls": {
-      "api.coingecko.com": 11,
+      "api.coingecko.com": 5,
       "futures.kraken.com": 19
     },
     "errors": {},
     "blocked_providers": {}
   },
-  "updated_at": "2026-12-10T23:40:07.126455+00:00",
+  "updated_at": "2026-12-11T00:37:39.523103+00:00",
   "market_risk": "HIGH",
   "active_event_count": 0,
   "regime": {
     "score": 31,
     "name": "RISK-OFF",
-    "breadth": 25.9
+    "breadth": 25.2
   },
   "tiers": {
     "core_count": 25,
@@ -34,7 +34,7 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "rank": 1,
-      "price": 47057,
+      "price": 46873,
       "tier": "CORE",
       "quality": 42,
       "final": 35,
@@ -49,11 +49,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-live+kraken",
-      "d7": -12.49,
-      "d30": -36.35,
+      "data_source": "coingecko-cache+kraken",
+      "d7": -12.58,
+      "d30": -36.28,
       "rs": 0.0,
-      "funding": 0.0054309066666664,
+      "funding": 0.0085830366666664,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -62,8 +62,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_XBTUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": 6.788633333333e-06
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": 1.0728795833333e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 54521.90976087563,
@@ -71,7 +71,7 @@
       "rsi4h": 53.60094055147469,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "LIVE"
+        "intraday": "CACHE"
       }
     },
     {
@@ -79,97 +79,7 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "rank": 2,
-      "price": 1449.88,
-      "tier": "CORE",
-      "quality": 44,
-      "final": 35,
-      "action_score": 35,
-      "confidence": 95,
-      "status": "INVALIDATED",
-      "base_status": "INVALIDATED",
-      "confirmation_score": 0,
-      "confirmation_checks": [],
-      "entry_signal": false,
-      "event_risk": "LOW",
-      "catalyst": "NEUTRAL",
-      "event_score": 0,
-      "events": [],
-      "data_source": "coingecko-cache+kraken",
-      "d7": -11.36,
-      "d30": -29.48,
-      "rs": 1.12,
-      "funding": 0.0056668133333336,
-      "funding_meta": {
-        "source": "kraken",
-        "status": "VERIFIED",
-        "unit": "percent",
-        "normalized_period_hours": 8,
-        "source_period_hours": 1,
-        "basis": "latest_historical_hourly_rate_8h_equivalent",
-        "instrument": "PF_ETHUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": 7.083516666667e-06
-      },
-      "model_version": "4.3-data-reliability",
-      "e20": 1593.0149111103958,
-      "e50": 1842.0930302912197,
-      "rsi4h": 57.22871905310664,
-      "technical_components": {
-        "daily": "CACHE",
-        "intraday": "CACHE"
-      }
-    },
-    {
-      "id": "binancecoin",
-      "symbol": "BNB",
-      "name": "BNB",
-      "rank": 5,
-      "price": 440.94,
-      "tier": "CORE",
-      "quality": 40,
-      "final": 35,
-      "action_score": 35,
-      "confidence": 95,
-      "status": "INVALIDATED",
-      "base_status": "INVALIDATED",
-      "confirmation_score": 0,
-      "confirmation_checks": [],
-      "entry_signal": false,
-      "event_risk": "LOW",
-      "catalyst": "NEUTRAL",
-      "event_score": 0,
-      "events": [],
-      "data_source": "coingecko-cache+kraken",
-      "d7": -15.79,
-      "d30": -34.99,
-      "rs": -3.31,
-      "funding": -0.02311933,
-      "funding_meta": {
-        "source": "kraken",
-        "status": "VERIFIED",
-        "unit": "percent",
-        "normalized_period_hours": 8,
-        "source_period_hours": 1,
-        "basis": "latest_historical_hourly_rate_8h_equivalent",
-        "instrument": "PF_BNBUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -2.88991625e-05
-      },
-      "model_version": "4.3-data-reliability",
-      "e20": 509.70900065450417,
-      "e50": 583.289121720419,
-      "rsi4h": 53.04470153783954,
-      "technical_components": {
-        "daily": "CACHE",
-        "intraday": "CACHE"
-      }
-    },
-    {
-      "id": "ripple",
-      "symbol": "XRP",
-      "name": "XRP",
-      "rank": 6,
-      "price": 0.781641,
+      "price": 1448.41,
       "tier": "CORE",
       "quality": 45,
       "final": 35,
@@ -185,10 +95,100 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+kraken",
-      "d7": -9.67,
-      "d30": -26.24,
-      "rs": 2.81,
-      "funding": -0.0068551666666664,
+      "d7": -11.17,
+      "d30": -29.18,
+      "rs": 1.41,
+      "funding": 0.00830232,
+      "funding_meta": {
+        "source": "kraken",
+        "status": "VERIFIED",
+        "unit": "percent",
+        "normalized_period_hours": 8,
+        "source_period_hours": 1,
+        "basis": "latest_historical_hourly_rate_8h_equivalent",
+        "instrument": "PF_ETHUSD",
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": 1.03779e-05
+      },
+      "model_version": "4.3-data-reliability",
+      "e20": 1593.0149111103958,
+      "e50": 1842.0930302912197,
+      "rsi4h": 57.22871905310664,
+      "technical_components": {
+        "daily": "CACHE",
+        "intraday": "CACHE"
+      }
+    },
+    {
+      "id": "binancecoin",
+      "symbol": "BNB",
+      "name": "BNB",
+      "rank": 5,
+      "price": 441.11,
+      "tier": "CORE",
+      "quality": 40,
+      "final": 35,
+      "action_score": 35,
+      "confidence": 95,
+      "status": "INVALIDATED",
+      "base_status": "INVALIDATED",
+      "confirmation_score": 0,
+      "confirmation_checks": [],
+      "entry_signal": false,
+      "event_risk": "LOW",
+      "catalyst": "NEUTRAL",
+      "event_score": 0,
+      "events": [],
+      "data_source": "coingecko-cache+kraken",
+      "d7": -15.93,
+      "d30": -34.97,
+      "rs": -3.35,
+      "funding": -0.0208732266666664,
+      "funding_meta": {
+        "source": "kraken",
+        "status": "VERIFIED",
+        "unit": "percent",
+        "normalized_period_hours": 8,
+        "source_period_hours": 1,
+        "basis": "latest_historical_hourly_rate_8h_equivalent",
+        "instrument": "PF_BNBUSD",
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -2.6091533333333e-05
+      },
+      "model_version": "4.3-data-reliability",
+      "e20": 509.70900065450417,
+      "e50": 583.289121720419,
+      "rsi4h": 53.04470153783954,
+      "technical_components": {
+        "daily": "CACHE",
+        "intraday": "CACHE"
+      }
+    },
+    {
+      "id": "ripple",
+      "symbol": "XRP",
+      "name": "XRP",
+      "rank": 6,
+      "price": 0.776949,
+      "tier": "CORE",
+      "quality": 45,
+      "final": 35,
+      "action_score": 35,
+      "confidence": 95,
+      "status": "INVALIDATED",
+      "base_status": "INVALIDATED",
+      "confirmation_score": 0,
+      "confirmation_checks": [],
+      "entry_signal": false,
+      "event_risk": "LOW",
+      "catalyst": "NEUTRAL",
+      "event_score": 0,
+      "events": [],
+      "data_source": "coingecko-live+kraken",
+      "d7": -9.69,
+      "d30": -26.13,
+      "rs": 2.89,
+      "funding": -0.008188603333333601,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -197,16 +197,16 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_XRPUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -8.568958333333e-06
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -1.0235754166667e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 0.8709998535329644,
       "e50": 1.00766691164992,
-      "rsi4h": 50.050676378970365,
+      "rsi4h": 46.336904067308986,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "CACHE"
+        "intraday": "LIVE"
       }
     },
     {
@@ -214,7 +214,7 @@
       "symbol": "SOL",
       "name": "Solana",
       "rank": 7,
-      "price": 58.02,
+      "price": 57.93,
       "tier": "CORE",
       "quality": 43,
       "final": 35,
@@ -230,10 +230,10 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+kraken",
-      "d7": -16.11,
-      "d30": -30.17,
-      "rs": -3.62,
-      "funding": 0.0025519433333336,
+      "d7": -16.89,
+      "d30": -30.01,
+      "rs": -4.31,
+      "funding": -0.0152246833333336,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -242,8 +242,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_SOLUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": 3.189929166667e-06
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -1.9030854166667e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 66.73466292193461,
@@ -259,7 +259,7 @@
       "symbol": "TRX",
       "name": "TRON",
       "rank": 9,
-      "price": 0.268666,
+      "price": 0.268175,
       "tier": "CORE",
       "quality": 49,
       "final": 35,
@@ -275,10 +275,10 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+kraken",
-      "d7": -5.18,
-      "d30": -15.28,
-      "rs": 7.3,
-      "funding": -0.016129806666666403,
+      "d7": -5.36,
+      "d30": -15.55,
+      "rs": 7.22,
+      "funding": -0.0429948366666664,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -287,8 +287,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_TRXUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -2.0162258333333e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -5.3743545833333e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 0.28381564148005245,
@@ -304,7 +304,7 @@
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "rank": 10,
-      "price": 60.46,
+      "price": 59.78,
       "tier": "CORE",
       "quality": 49,
       "final": 35,
@@ -319,11 +319,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-live+kraken",
-      "d7": -7.82,
-      "d30": -17.16,
-      "rs": 4.66,
-      "funding": 0.0091327466666664,
+      "data_source": "coingecko-cache+kraken",
+      "d7": -8.55,
+      "d30": -16.61,
+      "rs": 4.02,
+      "funding": -0.00544546,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -332,8 +332,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_HYPEUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": 1.1415933333333e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -6.806825e-06
       },
       "model_version": "4.3-data-reliability",
       "e20": 63.82806448115937,
@@ -341,7 +341,7 @@
       "rsi4h": 58.35675871139063,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "LIVE"
+        "intraday": "CACHE"
       }
     },
     {
@@ -349,7 +349,7 @@
       "symbol": "ZEC",
       "name": "Zcash",
       "rank": 11,
-      "price": 744.56,
+      "price": 745.21,
       "tier": "CORE",
       "quality": 41,
       "final": 35,
@@ -365,10 +365,10 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+kraken",
-      "d7": -20.06,
-      "d30": -29.51,
-      "rs": -7.58,
-      "funding": -0.01290117,
+      "d7": -22.06,
+      "d30": -27.94,
+      "rs": -9.48,
+      "funding": 0.007930443333333599,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -377,8 +377,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_ZECUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -1.61264625e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": 9.913054166667e-06
       },
       "model_version": "4.3-data-reliability",
       "e20": 827.8389227290737,
@@ -414,10 +414,10 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-live+no-derivatives",
-      "d7": 1.36,
-      "d30": 0.49,
-      "rs": 13.84,
+      "data_source": "coingecko-cache+no-derivatives",
+      "d7": 1.41,
+      "d30": 0.06,
+      "rs": 13.99,
       "funding": null,
       "funding_meta": {
         "source": "kraken",
@@ -433,7 +433,7 @@
       "rsi4h": 53.53211834090266,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "LIVE"
+        "intraday": "CACHE"
       }
     },
     {
@@ -441,7 +441,7 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "rank": 13,
-      "price": 0.0469257,
+      "price": 0.04692684,
       "tier": "CORE",
       "quality": 42,
       "final": 35,
@@ -457,10 +457,10 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+kraken",
-      "d7": -17.06,
-      "d30": -30.76,
-      "rs": -4.57,
-      "funding": 0.0059562899999999995,
+      "d7": -17.8,
+      "d30": -30.73,
+      "rs": -5.22,
+      "funding": -0.0092966666666664,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -469,8 +469,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_DOGEUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": 7.4453625e-06
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -1.1620833333333e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 0.05368213723099832,
@@ -486,7 +486,7 @@
       "symbol": "XMR",
       "name": "Monero",
       "rank": 15,
-      "price": 342.71,
+      "price": 344.16,
       "tier": "CORE",
       "quality": 43,
       "final": 35,
@@ -501,11 +501,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-cache+kraken",
-      "d7": -5.56,
-      "d30": -38.81,
-      "rs": 6.93,
-      "funding": -0.0379459666666664,
+      "data_source": "coingecko-live+kraken",
+      "d7": -4.83,
+      "d30": -38.94,
+      "rs": 7.75,
+      "funding": -0.17795896666666638,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -514,16 +514,16 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_XMRUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -4.7432458333333e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -0.000222448708333333
       },
       "model_version": "4.3-data-reliability",
       "e20": 386.222471253942,
       "e50": 457.0642943824917,
-      "rsi4h": 55.098450021028405,
+      "rsi4h": 57.36887718765285,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "CACHE"
+        "intraday": "LIVE"
       }
     },
     {
@@ -531,7 +531,7 @@
       "symbol": "WBT",
       "name": "WhiteBIT Coin",
       "rank": 16,
-      "price": 48.6,
+      "price": 48.47,
       "tier": "CORE",
       "quality": 43,
       "final": 35,
@@ -547,9 +547,9 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+no-derivatives",
-      "d7": -11.86,
-      "d30": -31.75,
-      "rs": 0.63,
+      "d7": -11.91,
+      "d30": -31.64,
+      "rs": 0.67,
       "funding": null,
       "funding_meta": {
         "source": "kraken",
@@ -588,11 +588,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-cache+kraken",
-      "d7": -16.71,
-      "d30": -30.28,
-      "rs": -4.22,
-      "funding": -0.01653427,
+      "data_source": "coingecko-live+kraken",
+      "d7": -17.62,
+      "d30": -30.24,
+      "rs": -5.04,
+      "funding": 0.0032478000000000003,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -601,16 +601,16 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_LINKUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -2.06678375e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": 4.05975e-06
       },
       "model_version": "4.3-data-reliability",
       "e20": 8.324934019009332,
       "e50": 9.462635745544462,
-      "rsi4h": 38.448118719165215,
+      "rsi4h": 44.931007336643056,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "CACHE"
+        "intraday": "LIVE"
       }
     },
     {
@@ -618,7 +618,7 @@
       "symbol": "ADA",
       "name": "Cardano",
       "rank": 18,
-      "price": 0.124243,
+      "price": 0.123981,
       "tier": "CORE",
       "quality": 44,
       "final": 35,
@@ -633,11 +633,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-live+kraken",
-      "d7": -12.15,
-      "d30": -28.56,
-      "rs": 0.34,
-      "funding": -0.01420542,
+      "data_source": "coingecko-cache+kraken",
+      "d7": -12.57,
+      "d30": -28.29,
+      "rs": 0.01,
+      "funding": 0.006144256666666401,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -646,8 +646,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_ADAUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -1.7756775e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": 7.680320833333e-06
       },
       "model_version": "4.3-data-reliability",
       "e20": 0.13965652330930442,
@@ -655,7 +655,7 @@
       "rsi4h": 40.07669638321798,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "LIVE"
+        "intraday": "CACHE"
       }
     },
     {
@@ -663,7 +663,7 @@
       "symbol": "XLM",
       "name": "Stellar",
       "rank": 21,
-      "price": 0.11723,
+      "price": 0.116922,
       "tier": "CORE",
       "quality": 50,
       "final": 35,
@@ -679,10 +679,10 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+kraken",
-      "d7": -0.86,
-      "d30": -19.21,
-      "rs": 11.63,
-      "funding": -0.010792340000000001,
+      "d7": -0.75,
+      "d30": -18.88,
+      "rs": 11.82,
+      "funding": -0.0250312766666664,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -691,8 +691,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_XLMUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -1.3490425e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -3.1289095833333e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 0.12432591731990435,
@@ -708,7 +708,7 @@
       "symbol": "BCH",
       "name": "Bitcoin Cash",
       "rank": 22,
-      "price": 181.81,
+      "price": 181.58,
       "tier": "CORE",
       "quality": 44,
       "final": 35,
@@ -723,11 +723,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-live+kraken",
-      "d7": -13.15,
-      "d30": -21.18,
-      "rs": -0.67,
-      "funding": 0.0045224900000000005,
+      "data_source": "coingecko-cache+kraken",
+      "d7": -13.54,
+      "d30": -21.19,
+      "rs": -0.96,
+      "funding": 0.0081906766666664,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -736,8 +736,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_BCHUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": 5.6531125e-06
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": 1.0238345833333e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 197.30399452034493,
@@ -745,7 +745,7 @@
       "rsi4h": 46.36700773861232,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "LIVE"
+        "intraday": "CACHE"
       }
     },
     {
@@ -753,7 +753,7 @@
       "symbol": "NEAR",
       "name": "NEAR Protocol",
       "rank": 23,
-      "price": 2.61,
+      "price": 2.62,
       "tier": "CORE",
       "quality": 42,
       "final": 35,
@@ -768,11 +768,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-live+kraken",
-      "d7": -24.86,
-      "d30": -27.13,
-      "rs": -12.38,
-      "funding": 0.012875256666666399,
+      "data_source": "coingecko-cache+kraken",
+      "d7": -25.6,
+      "d30": -26.22,
+      "rs": -13.02,
+      "funding": 0.014719876666666399,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -781,8 +781,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_NEARUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": 1.6094070833333e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": 1.8399845833333e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 3.038384308909664,
@@ -790,7 +790,7 @@
       "rsi4h": 30.166730814513556,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "LIVE"
+        "intraday": "CACHE"
       }
     },
     {
@@ -798,7 +798,7 @@
       "symbol": "XAUT",
       "name": "Tether Gold",
       "rank": 25,
-      "price": 3663.75,
+      "price": 3646.69,
       "tier": "CORE",
       "quality": 54,
       "final": 35,
@@ -814,9 +814,9 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+no-derivatives",
-      "d7": -1.25,
-      "d30": -8.72,
-      "rs": 11.24,
+      "d7": -1.74,
+      "d30": -9.2,
+      "rs": 10.84,
       "funding": null,
       "funding_meta": {
         "source": "kraken",
@@ -840,7 +840,7 @@
       "symbol": "LTC",
       "name": "Litecoin",
       "rank": 26,
-      "price": 35.94,
+      "price": 36.09,
       "tier": "CORE",
       "quality": 46,
       "final": 35,
@@ -855,11 +855,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-live+kraken",
-      "d7": -11.5,
-      "d30": -28.9,
-      "rs": 0.99,
-      "funding": -0.00254658,
+      "data_source": "coingecko-cache+kraken",
+      "d7": -11.13,
+      "d30": -28.79,
+      "rs": 1.44,
+      "funding": 0.0043053833333336,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -868,8 +868,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_LTCUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -3.183225e-06
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": 5.381729166667e-06
       },
       "model_version": "4.3-data-reliability",
       "e20": 39.39102708059556,
@@ -877,7 +877,7 @@
       "rsi4h": 57.141579628175116,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "LIVE"
+        "intraday": "CACHE"
       }
     },
     {
@@ -885,7 +885,7 @@
       "symbol": "CC",
       "name": "Canton",
       "rank": 27,
-      "price": 0.068331,
+      "price": 0.068522,
       "tier": "CORE",
       "quality": 46,
       "final": 35,
@@ -901,9 +901,9 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+no-derivatives",
-      "d7": -5.6,
-      "d30": -23.18,
-      "rs": 6.89,
+      "d7": -7.31,
+      "d30": -22.99,
+      "rs": 5.27,
       "funding": null,
       "funding_meta": {
         "source": "kraken",
@@ -928,9 +928,9 @@
       "symbol": "AVAX",
       "name": "Avalanche",
       "rank": 29,
-      "price": 5.58,
+      "price": 5.59,
       "tier": "CORE",
-      "quality": 44,
+      "quality": 43,
       "final": 35,
       "action_score": 35,
       "confidence": 95,
@@ -943,11 +943,11 @@
       "catalyst": "NEUTRAL",
       "event_score": 0,
       "events": [],
-      "data_source": "coingecko-live+kraken",
-      "d7": -10.96,
-      "d30": -32.72,
-      "rs": 1.52,
-      "funding": 0.01640683,
+      "data_source": "coingecko-cache+kraken",
+      "d7": -11.47,
+      "d30": -33.08,
+      "rs": 1.1,
+      "funding": -0.0200502066666664,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -956,8 +956,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_AVAXUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": 2.05085375e-05
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -2.5062758333333e-05
       },
       "model_version": "4.3-data-reliability",
       "e20": 6.232512110057849,
@@ -965,7 +965,7 @@
       "rsi4h": 47.06476591431331,
       "technical_components": {
         "daily": "CACHE",
-        "intraday": "LIVE"
+        "intraday": "CACHE"
       }
     },
     {
@@ -973,9 +973,9 @@
       "symbol": "SUI",
       "name": "Sui",
       "rank": 31,
-      "price": 0.57134,
+      "price": 0.571218,
       "tier": "CORE",
-      "quality": 45,
+      "quality": 44,
       "final": 35,
       "action_score": 35,
       "confidence": 80,
@@ -989,9 +989,9 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+no-derivatives",
-      "d7": -12.51,
-      "d30": -30.19,
-      "rs": -0.02,
+      "d7": -13.23,
+      "d30": -30.39,
+      "rs": -0.65,
       "funding": null,
       "funding_meta": {
         "source": "kraken",
@@ -1036,7 +1036,7 @@
       "data_source": "coingecko-cache+no-derivatives",
       "d7": 0.07,
       "d30": 0.28,
-      "rs": 12.55,
+      "rs": 12.64,
       "funding": null,
       "funding_meta": {
         "source": "kraken",
@@ -1060,7 +1060,7 @@
       "symbol": "UNI",
       "name": "Uniswap",
       "rank": 34,
-      "price": 3.74,
+      "price": 3.71,
       "tier": "CORE",
       "quality": 39,
       "final": 35,
@@ -1076,10 +1076,10 @@
       "event_score": 0,
       "events": [],
       "data_source": "coingecko-cache+kraken",
-      "d7": -17.75,
-      "d30": -44.59,
-      "rs": -5.27,
-      "funding": -0.0039867433333336,
+      "d7": -18.29,
+      "d30": -43.86,
+      "rs": -5.71,
+      "funding": -0.0026585966666664,
       "funding_meta": {
         "source": "kraken",
         "status": "VERIFIED",
@@ -1088,8 +1088,8 @@
         "source_period_hours": 1,
         "basis": "latest_historical_hourly_rate_8h_equivalent",
         "instrument": "PF_UNIUSD",
-        "observed_at": "2026-12-10T23:00:00Z",
-        "raw_relative_rate": -4.983429166667e-06
+        "observed_at": "2026-12-11T00:00:00Z",
+        "raw_relative_rate": -3.323245833333e-06
       },
       "model_version": "4.3-data-reliability",
       "e20": 4.455288929336115,
@@ -1126,8 +1126,8 @@
       "events": [],
       "data_source": "coingecko-cache+no-derivatives",
       "d7": -0.45,
-      "d30": -3.36,
-      "rs": 12.04,
+      "d30": -3.38,
+      "rs": 12.13,
       "funding": null,
       "funding_meta": {
         "source": "kraken",
@@ -1152,131 +1152,131 @@
       "id": "super-cat",
       "symbol": "SC",
       "name": "Super Cat",
-      "rank": 112,
+      "rank": 111,
       "price": 0.319493,
       "tier": "OPPORTUNITY",
       "quality": 77,
       "status": "RADAR",
       "d7": 6176125.17,
       "d30": 2312918.46,
-      "rs": 6176137.65
+      "rs": 6176137.75
     },
     {
       "id": "starknet",
       "symbol": "STRK",
       "name": "Starknet",
-      "rank": 109,
-      "price": 0.0418903,
+      "rank": 107,
+      "price": 0.04235431,
       "tier": "OPPORTUNITY",
-      "quality": 72,
+      "quality": 74,
       "status": "RADAR",
-      "d7": 13.44,
-      "d30": 9.58,
-      "rs": 25.93
+      "d7": 17.16,
+      "d30": 12.16,
+      "rs": 29.74
     },
     {
       "id": "pieverse",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
       "rank": 57,
-      "price": 4.4,
+      "price": 4.41,
       "tier": "OPPORTUNITY",
       "quality": 66,
       "status": "RADAR",
-      "d7": 70.83,
-      "d30": 135.2,
-      "rs": 83.32
-    },
-    {
-      "id": "hash-2",
-      "symbol": "HASH",
-      "name": "Provenance Blockchain",
-      "rank": 101,
-      "price": 0.00638954,
-      "tier": "OPPORTUNITY",
-      "quality": 62,
-      "status": "RADAR",
-      "d7": 20.43,
-      "d30": -3.18,
-      "rs": 32.91
-    },
-    {
-      "id": "bittorrent",
-      "symbol": "BTT",
-      "name": "BitTorrent",
-      "rank": 107,
-      "price": 3.43009e-07,
-      "tier": "OPPORTUNITY",
-      "quality": 62,
-      "status": "RADAR",
-      "d7": 17.79,
-      "d30": -3.5,
-      "rs": 30.28
-    },
-    {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "rank": 58,
-      "price": 23.51,
-      "tier": "OPPORTUNITY",
-      "quality": 62,
-      "status": "RADAR",
-      "d7": 4.92,
-      "d30": 21.86,
-      "rs": 17.4
+      "d7": 70.48,
+      "d30": 138.01,
+      "rs": 83.06
     },
     {
       "id": "bitway",
       "symbol": "BTW",
       "name": "Bitway",
       "rank": 40,
-      "price": 2.71,
+      "price": 2.76,
+      "tier": "OPPORTUNITY",
+      "quality": 62,
+      "status": "RADAR",
+      "d7": 21.99,
+      "d30": 140.0,
+      "rs": 34.57
+    },
+    {
+      "id": "bittorrent",
+      "symbol": "BTT",
+      "name": "BitTorrent",
+      "rank": 108,
+      "price": 3.43857e-07,
+      "tier": "OPPORTUNITY",
+      "quality": 62,
+      "status": "RADAR",
+      "d7": 17.51,
+      "d30": -3.27,
+      "rs": 30.09
+    },
+    {
+      "id": "hash-2",
+      "symbol": "HASH",
+      "name": "Provenance Blockchain",
+      "rank": 101,
+      "price": 0.00639566,
       "tier": "OPPORTUNITY",
       "quality": 61,
       "status": "RADAR",
-      "d7": 17.78,
-      "d30": 127.99,
-      "rs": 30.26
+      "d7": 18.09,
+      "d30": -3.91,
+      "rs": 30.67
     },
     {
       "id": "algorand",
       "symbol": "ALGO",
       "name": "Algorand",
       "rank": 68,
-      "price": 0.095363,
+      "price": 0.097204,
       "tier": "OPPORTUNITY",
-      "quality": 60,
+      "quality": 61,
       "status": "RADAR",
-      "d7": 0.57,
-      "d30": 7.88,
-      "rs": 13.05
-    },
-    {
-      "id": "sofiusd",
-      "symbol": "SOFID",
-      "name": "SoFiUSD",
-      "rank": 77,
-      "price": 0.999316,
-      "tier": "OPPORTUNITY",
-      "quality": 60,
-      "status": "RADAR",
-      "d7": 0.03,
-      "d30": -0.0,
-      "rs": 12.52
+      "d7": 2.79,
+      "d30": 7.11,
+      "rs": 15.37
     },
     {
       "id": "bianrensheng",
       "symbol": "币安人生",
       "name": "币安人生 (BinanceLife)",
       "rank": 94,
-      "price": 0.495658,
+      "price": 0.495062,
       "tier": "OPPORTUNITY",
-      "quality": 59,
+      "quality": 60,
       "status": "RADAR",
-      "d7": 11.98,
-      "d30": 1.97,
-      "rs": 24.47
+      "d7": 12.51,
+      "d30": 2.35,
+      "rs": 25.09
+    },
+    {
+      "id": "venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "rank": 60,
+      "price": 22.85,
+      "tier": "OPPORTUNITY",
+      "quality": 60,
+      "status": "RADAR",
+      "d7": 1.88,
+      "d30": 19.68,
+      "rs": 14.46
+    },
+    {
+      "id": "sofiusd",
+      "symbol": "SOFID",
+      "name": "SoFiUSD",
+      "rank": 77,
+      "price": 0.999342,
+      "tier": "OPPORTUNITY",
+      "quality": 60,
+      "status": "RADAR",
+      "d7": -0.01,
+      "d30": -0.0,
+      "rs": 12.57
     },
     {
       "id": "united-stables",
@@ -1287,9 +1287,9 @@
       "tier": "OPPORTUNITY",
       "quality": 58,
       "status": "RADAR",
-      "d7": 0.11,
-      "d30": 0.03,
-      "rs": 12.6
+      "d7": 0.15,
+      "d30": 0.07,
+      "rs": 12.73
     },
     {
       "id": "euro-coin",
@@ -1300,48 +1300,48 @@
       "tier": "OPPORTUNITY",
       "quality": 56,
       "status": "RADAR",
-      "d7": -0.45,
-      "d30": -3.55,
-      "rs": 12.03
+      "d7": -0.49,
+      "d30": -3.57,
+      "rs": 12.09
     },
     {
       "id": "pepe",
       "symbol": "PEPE",
       "name": "Pepe",
       "rank": 49,
-      "price": 3.65e-06,
+      "price": 3.67e-06,
       "tier": "OPPORTUNITY",
       "quality": 55,
       "status": "RADAR",
-      "d7": 9.03,
-      "d30": -31.05,
-      "rs": 21.52
+      "d7": 8.98,
+      "d30": -30.98,
+      "rs": 21.55
     },
     {
       "id": "gho",
       "symbol": "GHO",
       "name": "GHO",
       "rank": 74,
-      "price": 0.999259,
+      "price": 0.999423,
       "tier": "OPPORTUNITY",
       "quality": 54,
       "status": "RADAR",
       "d7": 0.15,
-      "d30": 0.13,
-      "rs": 12.64
+      "d30": 0.1,
+      "rs": 12.73
     },
     {
-      "id": "janus-henderson-anemoy-aaa-clo-fund",
-      "symbol": "JAAA",
-      "name": "Janus Henderson Anemoy AAA CLO Fund",
-      "rank": 84,
-      "price": 1.06,
+      "id": "open-usd",
+      "symbol": "OUSD",
+      "name": "Open USD",
+      "rank": 50,
+      "price": 0.999515,
       "tier": "OPPORTUNITY",
       "quality": 54,
       "status": "RADAR",
-      "d7": 0.11,
-      "d30": 0.42,
-      "rs": 12.59
+      "d7": 0.1,
+      "d30": 0.01,
+      "rs": 12.68
     }
   ],
   "promotions": [
@@ -1349,53 +1349,53 @@
       "id": "super-cat",
       "symbol": "SC",
       "name": "Super Cat",
-      "rank": 112,
+      "rank": 111,
       "price": 0.319493,
       "tier": "OPPORTUNITY",
       "quality": 77,
       "status": "RADAR",
       "d7": 6176125.17,
       "d30": 2312918.46,
-      "rs": 6176137.65
+      "rs": 6176137.75
     },
     {
       "id": "starknet",
       "symbol": "STRK",
       "name": "Starknet",
-      "rank": 109,
-      "price": 0.0418903,
+      "rank": 107,
+      "price": 0.04235431,
       "tier": "OPPORTUNITY",
-      "quality": 72,
+      "quality": 74,
       "status": "RADAR",
-      "d7": 13.44,
-      "d30": 9.58,
-      "rs": 25.93
+      "d7": 17.16,
+      "d30": 12.16,
+      "rs": 29.74
     },
     {
       "id": "pieverse",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
       "rank": 57,
-      "price": 4.4,
+      "price": 4.41,
       "tier": "OPPORTUNITY",
       "quality": 66,
       "status": "RADAR",
-      "d7": 70.83,
-      "d30": 135.2,
-      "rs": 83.32
+      "d7": 70.48,
+      "d30": 138.01,
+      "rs": 83.06
     },
     {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "rank": 58,
-      "price": 23.51,
+      "id": "bitway",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "rank": 40,
+      "price": 2.76,
       "tier": "OPPORTUNITY",
       "quality": 62,
       "status": "RADAR",
-      "d7": 4.92,
-      "d30": 21.86,
-      "rs": 17.4
+      "d7": 21.99,
+      "d30": 140.0,
+      "rs": 34.57
     }
   ],
   "alerts": [],
